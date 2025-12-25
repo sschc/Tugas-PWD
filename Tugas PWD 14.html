@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pengulangan Angka</title>
+</head>
+<body>
+
+<h3>Form Input Nilai</h3>
+
+<form>
+    Masukkan Angka :
+    <input type="number" id="nilai">
+    <button type="button" onclick="proses()">Proses</button>
+</form>
+
+<hr>
+
+<div id="hasil"></div>
+
+<script>
+function proses() {
+    let n = document.getElementById("nilai").value;
+    let output = "";
+
+    for (let i = 1; i <= n; i++) {
+
+        if (i % 15 === 0) {
+            output += i + " = WEB<br>";
+        } 
+        else if (i % 5 === 0) {
+            output += i + " = Unindra<br>";
+        } 
+        else if (i % 3 === 0) {
+            output += i + " = TI<br>";
+        } 
+        else {
+            output += i + "<br>";
+        }
+    }
+
+    document.getElementById("hasil").innerHTML = output;
+}
+</script>
+
+</body>
+</html>
